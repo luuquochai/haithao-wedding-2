@@ -84,5 +84,12 @@
   "ogImage": "images/og.jpg",
   "ogFrom": "uploads/3882f030577c.jpg",
   "autoScroll": 1,
-  "autoScrollSpeed": 50
+  "autoScrollSpeed": 50,
+  "guestPrefix": "TRÂN TRỌNG KÍNH MỜI:",
+  "guests": [
+    {
+      "name": "Các thầy giáo, cô giáo, cô chú/anh/chị nhân viên trường THCS Bình Sơn",
+      "slug": "thcs-binh-son"
+    }
+  ]
 }
